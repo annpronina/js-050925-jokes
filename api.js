@@ -1,9 +1,14 @@
-const jokeContainer = document.getElementById("joke-container");
-const setup = document.getElementById("setup");
-const punchline = document.getElementById("punchline");
-const loadBtn = document.getElementById("loadJokeBtn");
-const status = document.getElementById("status");
+var jokeContainer = document.getElementById("joke-container");
+var setup = document.getElementById("setup").textContent;
+var punchline = document.getElementById("punchline").textContent;
+var loadBtn = document.getElementById("loadJokeBtn");
+var status = document.getElementById("status");
+
+
+async function loadJoke() {
+    status.textContent = "Loading.."
+}
 
 loadBtn.addEventListener("click", () => {
-    fetchJoke();
+    loadJoke();
 });
